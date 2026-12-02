@@ -1,181 +1,65 @@
-<!DOCTYPE html>
-<html lang="vi">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Đinh Quang Hào | C/C++ & Phát triển web</title>
-    <meta name="description" content="Portfolio của Đinh Quang Hào: định hướng C/C++, tối ưu hệ thống và thực hành phát triển web. Xem dự án, hành trình học tập và CV.">
-    <meta name="author" content="Đinh Quang Hào">
-    <meta name="theme-color" content="#2563eb">
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="vi_VN">
-    <meta property="og:title" content="Đinh Quang Hào | Portfolio">
-    <meta property="og:description" content="Từ sự tò mò về máy tính đến những sản phẩm web có thể trải nghiệm. Xem dự án và kết nối với Hào.">
-    <meta property="og:image" content="https://dinhquanhao.github.io/profileQuuanghh/assets/images/avatar.jpg.png">
-    <meta property="og:url" content="https://dinhquanhao.github.io/profileQuuanghh/">
-    <link rel="canonical" href="https://dinhquanhao.github.io/profileQuuanghh/">
-    <link rel="stylesheet" href="./css/style.css">
+<!doctype html>
+<html lang="vi" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đinh Quang Hào | C/C++, Hệ thống &amp; Phát triển Web</title>
+    <meta
+      name="description"
+      content="Portfolio của Đinh Quang Hào (Quuanghh): định hướng C/C++, cấu trúc dữ liệu, tối ưu hệ thống, đồ họa WebGL và phát triển web hiện đại."
+    />
+    <meta name="author" content="Đinh Quang Hào" />
+    <meta name="theme-color" content="#050507" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:title" content="Đinh Quang Hào | Interactive Studio Portfolio" />
+    <meta
+      property="og:description"
+      content="Từ sự tò mò về máy tính và C/C++ đến những sản phẩm web có thể trải nghiệm. Khám phá dự án, năng lực và hành trình của Hào."
+    />
+    <meta
+      property="og:image"
+      content="https://dinhquanhao.github.io/profileQuuanghh/assets/images/avatar.jpg.png"
+    />
+    <meta property="og:url" content="https://dinhquanhao.github.io/profileQuuanghh/" />
+    <link rel="canonical" href="https://dinhquanhao.github.io/profileQuuanghh/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Đinh Quang Hào",
-      "url": "https://dinhquanhao.github.io/profileQuuanghh/",
-      "image": "https://dinhquanhao.github.io/profileQuuanghh/assets/images/avatar.jpg.png",
-      "knowsAbout": ["C", "C++", "HTML", "CSS", "JavaScript"],
-      "sameAs": ["https://github.com/dinhquanhao", "https://www.facebook.com/share/1Ctb9f6psq/", "https://www.tiktok.com/@hafo10032007"]
-    }
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Đinh Quang Hào",
+        "alternateName": "Quuanghh",
+        "url": "https://dinhquanhao.github.io/profileQuuanghh/",
+        "image": "https://dinhquanhao.github.io/profileQuuanghh/assets/images/avatar.jpg.png",
+        "jobTitle": "Software Developer — C/C++, Systems & Web",
+        "knowsAbout": ["C", "C++", "Data Structures", "Algorithms", "TypeScript", "React", "Three.js", "Python"],
+        "sameAs": [
+          "https://github.com/dinhquanhao",
+          "https://www.facebook.com/share/1Ctb9f6psq/",
+          "https://www.tiktok.com/@hafo10032007",
+          "https://www.instagram.com/quuanghafo"
+        ]
+      }
     </script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXHK8LHCVC"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
+      function gtag() {
+        dataLayer.push(arguments);
+      }
       gtag('js', new Date());
       gtag('config', 'G-XXHK8LHCVC');
     </script>
-</head>
-<body>
-    <a class="skip-link" href="#main">Bỏ qua menu</a>
-    <header>
-        <div class="container nav-content">
-            <a class="logo" href="#home" aria-label="Quuanghh — về hồ sơ">quuanghh<span>.</span></a>
-            <nav class="nav-links" aria-label="Điều hướng chính">
-                <a class="nav-btn active" href="#home" aria-current="page">Hồ sơ</a>
-                <a class="nav-btn" href="#projects">Dự án</a>
-                <a class="nav-btn" href="#journey">Hành trình</a>
-            </nav>
-            <div class="header-right">
-                <time class="digital-clock" id="clock" aria-label="Giờ hiện tại" data-js></time>
-                <button class="theme-toggle" type="button" aria-label="Bật giao diện tối" aria-pressed="false" data-js>
-                    <span id="themeIcon" aria-hidden="true">◐</span>
-                </button>
-            </div>
-        </div>
-    </header>
-
-    <main id="main" tabindex="-1">
-        <section id="home" class="page-section active-page" aria-labelledby="home-title">
-            <div class="container">
-                <div class="hero">
-                    <div class="hero-copy">
-                        <p class="eyebrow">XIN CHÀO, MÌNH LÀ HÀO</p>
-                        <h1 id="home-title" tabindex="-1">Đinh Quang Hào<span>Lập trình từ sự tò mò.</span></h1>
-                        <p class="hero-description">Mình quan tâm đến <strong>C/C++, hiệu năng phần mềm và cách máy tính vận hành</strong>. Mình cũng thực hành phát triển web để biến những điều học được thành sản phẩm có thể trải nghiệm.</p>
-                        <p class="location">Cao Bằng → TP. Hồ Chí Minh</p>
-                        <div class="hero-actions">
-                            <a class="btn" href="#projects">Xem dự án <span aria-hidden="true">→</span></a>
-                            <a class="btn btn-secondary" href="mailto:fshi0206@gmail.com">Liên hệ</a>
-                            <a class="text-link" href="./assets/dinh-quang-hao-cv.pdf" download>Tải CV (PDF) <span aria-hidden="true">↓</span></a>
-                        </div>
-                    </div>
-                    <div class="portrait-card">
-                        <button class="avatar-wrapper" type="button" aria-label="Phóng to ảnh đại diện" aria-pressed="false" data-avatar>
-                            <img class="avatar-img" src="./assets/images/avatar.jpg.png" alt="Ảnh đại diện Đinh Quang Hào" width="320" height="360">
-                        </button>
-                        <div class="portrait-caption"><span>QUUANGHH / PORTFOLIO</span><span aria-hidden="true">+</span></div>
-                    </div>
-                </div>
-
-                <div class="section-heading"><p class="eyebrow">01 / NỀN TẢNG</p><h2>Học để hiểu. Làm để kiểm chứng.</h2></div>
-                <div class="skill-grid">
-                    <article class="glass-card">
-                        <span class="card-number" aria-hidden="true">01</span><h3>C/C++ & thuật toán</h3>
-                        <p>Định hướng học tập: cấu trúc dữ liệu, thuật toán, quản lý bộ nhớ và cách lựa chọn giải pháp phù hợp với bài toán.</p>
-                        <span class="tag">Đang học và rèn luyện</span>
-                    </article>
-                    <article class="glass-card">
-                        <span class="card-number" aria-hidden="true">02</span><h3>Phát triển web</h3>
-                        <p>Thực hành HTML, CSS và JavaScript qua chính portfolio này: bố cục responsive, điều hướng, lưu giao diện và xử lý sự kiện.</p>
-                        <a class="text-link" href="#projects">Xem phần đã thực hiện →</a>
-                    </article>
-                    <article class="glass-card">
-                        <span class="card-number" aria-hidden="true">03</span><h3>Máy tính & hệ thống</h3>
-                        <p>Quan tâm đến PC building, Windows/Linux và hiệu năng. Hướng tới việc đo đạc trước khi kết luận một thay đổi có hiệu quả.</p>
-                        <span class="tag">Hướng quan tâm</span>
-                    </article>
-                </div>
-
-                <section id="contact" class="contact-card glass-card" aria-labelledby="contact-title">
-                    <div><p class="eyebrow">CÙNG KẾT NỐI</p><h2 id="contact-title">Trao đổi một ý tưởng?</h2><p>Mình muốn kết nối để trao đổi kiến thức và cùng thực hành những dự án phù hợp.</p></div>
-                    <div class="contact-links">
-                        <a href="mailto:fshi0206@gmail.com">fshi0206@gmail.com <span aria-hidden="true">→</span></a>
-                        <a href="https://github.com/dinhquanhao" target="_blank" rel="noopener noreferrer">GitHub / dinhquanhao <span aria-hidden="true">→</span></a>
-                        <a href="tel:0363044482">0363 044 482</a>
-                        <button class="text-link" type="button" data-open-qr data-js>Xem mã QR Zalo →</button>
-                    </div>
-                </section>
-                <div class="social-links" aria-label="Mạng xã hội">
-                    <a href="https://www.facebook.com/share/1Ctb9f6psq/" target="_blank" rel="noopener noreferrer">Facebook →</a>
-                    <a href="https://www.instagram.com/quuanghafo" target="_blank" rel="noopener noreferrer">Instagram →</a>
-                    <a href="https://www.tiktok.com/@hafo10032007" target="_blank" rel="noopener noreferrer">TikTok →</a>
-                    <a href="https://zalo.me/0363044482" target="_blank" rel="noopener noreferrer">Zalo →</a>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="page-section" aria-labelledby="projects-title">
-            <div class="container">
-                <div class="section-heading"><p class="eyebrow">02 / DỰ ÁN</p><h2 id="projects-title" tabindex="-1">Một sản phẩm, từ mã nguồn đến trải nghiệm.</h2><p>Dự án cá nhân có mã nguồn công khai để bạn xem cách mình tổ chức và xây dựng.</p></div>
-                <article class="project-card glass-card">
-                    <a class="project-preview" href="./index.html#home" aria-label="Mở demo portfolio"><img src="./assets/images/portfolio-preview.png" alt="Ảnh chụp giao diện portfolio Đinh Quang Hào" width="1200" height="800" loading="lazy"></a>
-                    <div class="project-content">
-                        <div class="project-label"><span class="tag">Dự án cá nhân</span><span>01</span></div>
-                        <h3>Quuanghh — Personal Portfolio</h3>
-                        <p>Website giới thiệu bản thân, trình bày dự án và cung cấp kênh liên hệ. Mã nguồn sử dụng HTML, CSS và JavaScript thuần.</p>
-                        <ul class="feature-list">
-                            <li>Giao diện thích ứng với điện thoại và máy tính.</li>
-                            <li>Điều hướng theo mục, hỗ trợ liên kết trực tiếp và nội dung khi tắt JavaScript.</li>
-                            <li>Chế độ sáng/tối được lưu trên trình duyệt.</li>
-                            <li>Bảng quản lý lượt truy cập dùng chung; tích hợp Firebase tùy chọn, mặc định tắt.</li>
-                        </ul>
-                        <div class="tech-tags" aria-label="Công nghệ"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git</span></div>
-                        <div class="project-actions">
-                            <a class="btn" href="https://github.com/dinhquanhao/profileQuuanghh" target="_blank" rel="noopener noreferrer">Xem mã nguồn →</a>
-                            <a class="text-link" href="./index.html#home">Mở demo →</a>
-                        </div>
-                    </div>
-                </article>
-                <div class="project-notes">
-                    <div><h3>Bài toán</h3><p>Giữ website đơn giản, dễ chỉnh sửa và chạy được mà không cần công cụ build.</p></div>
-                    <div><h3>Cách thực hiện</h3><p>Tách nội dung, giao diện và tương tác; bổ sung chức năng JavaScript trên nền HTML vẫn đọc được.</p></div>
-                    <div><h3>Hướng phát triển</h3><p>Bổ sung các bài thực hành C/C++ có mã nguồn và kết quả đo cụ thể khi hoàn thành.</p></div>
-                </div>
-            </div>
-        </section>
-
-        <section id="journey" class="page-section" aria-labelledby="journey-title">
-            <div class="container">
-                <div class="section-heading"><p class="eyebrow">03 / HÀNH TRÌNH</p><h2 id="journey-title" tabindex="-1">Từng bước xây nền tảng.</h2><p>Những chủ đề mình đã tiếp cận và hướng học tập tiếp theo.</p></div>
-                <div class="journey-grid">
-                    <ol class="timeline">
-                        <li><span class="timeline-year">2022</span><div><h3>Bắt đầu với C/C++</h3><p>Tiếp cận lập trình và cấu trúc dữ liệu cơ bản, hình thành sự quan tâm đến thuật toán và hiệu suất.</p></div></li>
-                        <li><span class="timeline-year">2023</span><div><h3>Tìm hiểu phần cứng</h3><p>Khám phá PC building, cấu hình máy tính và cách phần cứng ảnh hưởng đến trải nghiệm sử dụng.</p></div></li>
-                        <li><span class="timeline-year">2024</span><div><h3>Quan tâm đến hệ thống</h3><p>Tìm hiểu cấu hình game server, quản lý tài nguyên và các yếu tố ảnh hưởng đến độ trễ.</p></div></li>
-                        <li><span class="timeline-year">2025 → nay</span><div><h3>Thực hành qua sản phẩm web</h3><p>Xây dựng portfolio bằng HTML/CSS/JavaScript và tiếp tục rèn luyện lập trình C/C++.</p></div></li>
-                    </ol>
-                    <aside class="glass-card learning-card"><p class="eyebrow">HƯỚNG TIẾP THEO</p><h3>Làm rõ điều mình học bằng sản phẩm.</h3><p>Tập trung vào bài thực hành nhỏ, ghi lại cách giải quyết và đo kết quả khi cần đánh giá hiệu năng.</p><a class="text-link" href="./cv.html">Xem CV dạng web →</a><a class="text-link" href="./assets/dinh-quang-hao-cv.pdf" download>Tải CV (PDF) ↓</a></aside>
-                </div>
-                <details class="personal-notes glass-card">
-                    <summary>Ngoài những dòng code</summary>
-                    <p>Mình thích nghe Lofi, Chill và Ballad khi làm việc hoặc thư giãn; cũng quan tâm đến phim kinh dị và tâm lý.</p>
-                    <ul id="musicList" class="music-list">
-                        <li><a href="https://www.youtube.com/results?search_query=Kh%C3%B4ng%20bu%C3%B4ng" target="_blank" rel="noopener noreferrer">Không buông →</a></li>
-                        <li><a href="https://www.youtube.com/results?search_query=Ng%C3%A0y%20n%C3%A0y%20n%C4%83m%20%E1%BA%A5y" target="_blank" rel="noopener noreferrer">Ngày này năm ấy →</a></li>
-                        <li><a href="https://www.youtube.com/results?search_query=Ng%C3%A0y%20th%C3%A1ng%20sau%20n%C3%A0y" target="_blank" rel="noopener noreferrer">Ngày tháng sau này →</a></li>
-                        <li><a href="https://www.youtube.com/results?search_query=Nh%C6%B0%20anh%20%C4%91%C3%A3%20th%E1%BA%A5y%20em" target="_blank" rel="noopener noreferrer">Như anh đã thấy em →</a></li>
-                        <li><a href="https://www.youtube.com/results?search_query=Ng%C3%A0y%20em%20%C4%91%E1%BA%B9p%20nh%E1%BA%A5t" target="_blank" rel="noopener noreferrer">Ngày em đẹp nhất →</a></li>
-                    </ul>
-                </details>
-            </div>
-        </section>
-    </main>
-
-    <footer class="container"><p>© <span id="currentYear">2026</span> Đinh Quang Hào</p><a href="https://github.com/dinhquanhao/profileQuuanghh" target="_blank" rel="noopener noreferrer">Được xây dựng bằng HTML, CSS & JavaScript →</a></footer>
-    <button class="scroll-up-btn" type="button" aria-label="Về đầu trang" data-js>↑</button>
-    <dialog id="zaloModal" aria-labelledby="qr-title">
-        <div class="qr-content"><h2 id="qr-title">Kết nối qua Zalo</h2><img src="./assets/images/zalo-qr.png.png" alt="Mã QR Zalo của Đinh Quang Hào" width="280" height="280"><form method="dialog"><button class="btn" type="submit">Đóng</button></form></div>
-    </dialog>
-    <script src="./js/script.js"></script>
-    <script type="module" src="./js/tracker.js"></script>
-</body>
+  </head>
+  <body class="bg-[#050507] text-[#F8FAFC] antialiased selection:bg-[#2563EB] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
