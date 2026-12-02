@@ -68,6 +68,22 @@ export default function App() {
     }
   }, []);
 
+  useEffect(() => {
+    const syncHash = () => {
+      if (window.location.hash) {
+        const id = window.location.hash.replace(/^#/, '');
+        const el = document.getElementById(id);
+        if (el) el.scrollIntoView({ behavior: 'auto', block: 'start' });
+      }
+    };
+    window.addEventListener('hashchange', syncHash);
+    const timer = window.setTimeout(syncHash, 80);
+    return () => {
+      window.removeEventListener('hashchange', syncHash);
+      window.clearTimeout(timer);
+    };
+  }, []);
+
   return (
     <div className="bg-studio-grain relative min-h-screen bg-[#050507] text-[#F8FAFC]">
       <a

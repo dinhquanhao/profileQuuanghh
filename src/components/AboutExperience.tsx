@@ -145,8 +145,12 @@ export function AboutExperience() {
               </div>
 
               <div className="grid grid-cols-2 gap-3">
-                {TECH_MATRIX.map((tech) => {
+                {TECH_MATRIX.map((tech, idx) => {
                   const showTooltip = hoveredTech === tech.name;
+                  const alignClass =
+                    idx % 2 === 0
+                      ? 'left-0 translate-x-0 sm:left-1/2 sm:-translate-x-1/2'
+                      : 'right-0 left-auto translate-x-0 sm:left-1/2 sm:right-auto sm:-translate-x-1/2';
                   return (
                     <div
                       key={tech.name}
@@ -157,7 +161,7 @@ export function AboutExperience() {
                       onBlur={() => setHoveredTech(null)}
                       className="group relative rounded-xl border border-white/[0.08] bg-[#050507] p-3.5 transition-colors hover:border-[#3B82F6]/60 focus:border-[#3B82F6]"
                     >
-                      <div className="flex items-center justify-between">
+                      <div className="flex items-center justify-between gap-1">
                         <TechIcon iconKey={tech.iconKey} />
                         <span className="rounded bg-[#0B0E14] px-1.5 py-0.5 font-mono text-[10px] text-[#94A3B8]">
                           {tech.proficiency}
@@ -171,7 +175,7 @@ export function AboutExperience() {
                       {showTooltip && (
                         <div
                           role="tooltip"
-                          className="pointer-events-none absolute -top-2 left-1/2 z-20 w-52 -translate-x-1/2 -translate-y-full rounded-xl border border-[#3B82F6]/45 bg-[#10141D] p-2.5 text-[11px] leading-snug text-[#F8FAFC] shadow-2xl"
+                          className={`pointer-events-none absolute -top-2 z-20 w-48 rounded-xl border border-[#3B82F6]/45 bg-[#10141D] p-2.5 text-[11px] leading-snug text-[#F8FAFC] shadow-2xl sm:w-52 ${alignClass} -translate-y-full`}
                         >
                           {tech.tooltip}
                         </div>
